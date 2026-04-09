@@ -8,8 +8,12 @@ export interface Driver {
   licenseType: string;
   available: boolean;
   avatar: string;
+  avatarUrl?: string;
   lat: number;
   lng: number;
+  type?: string;
+  rating?: number;
+  skills?: string[];
 }
 
 export interface Job {
@@ -43,12 +47,12 @@ export interface Message {
 }
 
 export const mockDrivers: Driver[] = [
-  { id: "d1", name: "Marcus Johnson", email: "marcus@email.com", phone: "+1 555-0101", location: "Los Angeles, CA", experience: 8, licenseType: "CDL-A", available: true, avatar: "MJ", lat: 34.05, lng: -118.24 },
-  { id: "d2", name: "Sarah Chen", email: "sarah@email.com", phone: "+1 555-0102", location: "San Francisco, CA", experience: 5, licenseType: "CDL-B", available: true, avatar: "SC", lat: 37.77, lng: -122.42 },
-  { id: "d3", name: "James Williams", email: "james@email.com", phone: "+1 555-0103", location: "Phoenix, AZ", experience: 12, licenseType: "CDL-A", available: false, avatar: "JW", lat: 33.45, lng: -112.07 },
-  { id: "d4", name: "Elena Rodriguez", email: "elena@email.com", phone: "+1 555-0104", location: "Denver, CO", experience: 3, licenseType: "CDL-B", available: true, avatar: "ER", lat: 39.74, lng: -104.99 },
-  { id: "d5", name: "David Kim", email: "david@email.com", phone: "+1 555-0105", location: "Seattle, WA", experience: 7, licenseType: "CDL-A", available: true, avatar: "DK", lat: 47.61, lng: -122.33 },
-  { id: "d6", name: "Aisha Patel", email: "aisha@email.com", phone: "+1 555-0106", location: "Portland, OR", experience: 4, licenseType: "CDL-B", available: false, avatar: "AP", lat: 45.52, lng: -122.68 },
+  { id: "d1", name: "Marcus Johnson", email: "marcus@email.com", phone: "+1 555-0101", location: "Los Angeles, CA", experience: 8, licenseType: "CDL-A", available: true, avatar: "MJ", avatarUrl: "https://i.pravatar.cc/100?u=d1", lat: 34.05, lng: -118.24, type: "Long Haul", rating: 4.9, skills: ["Long Distance", "Night Shift", "Clean Record"] },
+  { id: "d2", name: "Sarah Chen", email: "sarah@email.com", phone: "+1 555-0102", location: "San Francisco, CA", experience: 5, licenseType: "CDL-B", available: true, avatar: "SC", avatarUrl: "https://i.pravatar.cc/100?u=d2", lat: 37.77, lng: -122.42, type: "Delivery / Ride", rating: 4.7, skills: ["Urban Delivery", "Flexible Hours"] },
+  { id: "d3", name: "James Williams", email: "james@email.com", phone: "+1 555-0103", location: "Phoenix, AZ", experience: 12, licenseType: "CDL-A", available: false, avatar: "JW", avatarUrl: "https://i.pravatar.cc/100?u=d3", lat: 33.45, lng: -112.07, type: "Tanker", rating: 4.8, skills: ["Hazmat", "Long Distance", "Clean Record"] },
+  { id: "d4", name: "Elena Rodriguez", email: "elena@email.com", phone: "+1 555-0104", location: "Denver, CO", experience: 3, licenseType: "CDL-B", available: true, avatar: "ER", avatarUrl: "https://i.pravatar.cc/100?u=d4", lat: 39.74, lng: -104.99, type: "Delivery / Ride", rating: 4.5, skills: ["Urban Delivery", "Weekend Shifts"] },
+  { id: "d5", name: "David Kim", email: "david@email.com", phone: "+1 555-0105", location: "Seattle, WA", experience: 7, licenseType: "CDL-A", available: true, avatar: "DK", avatarUrl: "https://i.pravatar.cc/100?u=d5", lat: 47.61, lng: -122.33, type: "Flatbed", rating: 4.6, skills: ["Flatbed", "Night Shift", "Mountain Routes"] },
+  { id: "d6", name: "Aisha Patel", email: "aisha@email.com", phone: "+1 555-0106", location: "Portland, OR", experience: 4, licenseType: "CDL-B", available: false, avatar: "AP", avatarUrl: "https://i.pravatar.cc/100?u=d6", lat: 45.52, lng: -122.68, type: "Regional", rating: 4.4, skills: ["Regional Routes", "Clean Record"] },
 ];
 
 export const mockJobs: Job[] = [
